@@ -1,0 +1,89 @@
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    color: #d4da39;
+    padding: 20px;
+}
+
+/* Main header box */
+.main-fieldset h1 {
+    background-color: #222;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    font-size: 22px;
+    text-align: center;
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px auto;   /* centers the header box */
+}
+
+/* Form box */
+form {
+    background-color: #131111de;
+    padding: 20px;
+    border-radius: 8px;
+    width: 380px;               /* matches header width */
+    margin: auto;
+    color: #ece11c;
+}
+
+/* styling fieldset */
+fieldset {
+    border: 1px solid #767272a5;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* styling legend font */
+legend {
+    font-weight: bold;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #fff;
+}
+
+/* styling label */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+}
+
+/* Input,Select and textarea */
+.main-fieldset input,
+.main-fieldset select,
+.main-fieldset textarea {
+    width: 80%;                 /* smaller input box */
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background-color: #222;
+    color: #fff;
+}
+
+/* radio and checkbox styling*/
+.main-fieldset input[type="radio"],
+.main-fieldset input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* button */
+.main-fieldset button {
+    width: 100%;
+    padding: 10px;
+    background-color: #444;
+    color: rgb(76, 225, 31);
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7c7c79e8;
+}
